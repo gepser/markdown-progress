@@ -2,7 +2,7 @@ module geps.dev/progress
 
 go 1.25
 
-require github.com/GoogleCloudPlatform/functions-framework-go v1.9.2
+require github.com/GoogleCloudPlatform/functions-framework-go v1.9.3
 
 require (
 	github.com/cloudevents/sdk-go/v2 v2.15.2 // indirect
